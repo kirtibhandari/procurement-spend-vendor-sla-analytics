@@ -1,0 +1,151 @@
+﻿Contract_ID,Supplier_Name,Procurement_Category,Region_UAE,Contract_Value_AED,Actual_Spend_AED,Target_Delivery_Days,Actual_Delivery_Days,Defect_Loss_Rate_Pct,SLA_Compliance_Score_Pct,Vendor_Risk_Level,Contract_Status
+UAE-PROC-2024-001,Al Futtaim Supply Logistics,Logistics & Freight,Dubai,2553000,2448800.0,5,8,1.13,87.2,Medium Risk,Under Audit
+UAE-PROC-2024-002,Emirates Cargo & Warehousing Co,Cold Chain Distribution,Ras Al Khaimah,560000,517900.0,5,5,3.99,92.0,Low Risk,Active
+UAE-PROC-2024-003,Etihad Cargo Operations,Warehousing & Storage,Fujairah,3736000,3568900.0,14,14,6.15,87.7,Medium Risk,Active
+UAE-PROC-2024-004,DP World Commercial Logistics,Equipment Maintenance,Sharjah,2576000,2434000.0,7,7,1.06,97.9,Low Risk,Active
+UAE-PROC-2024-005,Al Habtoor Transport & Storage,Packaging & Pallets,Fujairah,2466000,2587200.0,10,12,1.29,90.4,Low Risk,Renewal Due
+UAE-PROC-2024-006,Emirates Cargo & Warehousing Co,Cold Chain Distribution,Sharjah,3262000,3302400.0,3,3,5.09,89.8,Medium Risk,Active
+UAE-PROC-2024-007,Emirates Cargo & Warehousing Co,Warehousing & Storage,Dubai,3413000,3291800.0,7,7,3.03,93.9,Low Risk,Active
+UAE-PROC-2024-008,Al Futtaim Supply Logistics,Packaging & Pallets,Dubai,1701000,1710300.0,5,5,3.68,92.6,Low Risk,Active
+UAE-PROC-2024-009,Al Futtaim Supply Logistics,Cold Chain Distribution,Abu Dhabi,2956000,3118200.0,3,3,6.23,87.5,Medium Risk,Active
+UAE-PROC-2024-010,Crown Logistics Middle East,Packaging & Pallets,Dubai,2028000,2162100.0,14,17,2.63,84.2,Medium Risk,Renewal Due
+UAE-PROC-2024-011,Crown Logistics Middle East,Equipment Maintenance,Abu Dhabi,2469000,2326600.0,14,16,2.27,88.5,Medium Risk,Under Audit
+UAE-PROC-2024-012,Crown Logistics Middle East,Cold Chain Distribution,Ras Al Khaimah,3265000,3118400.0,5,7,3.9,85.2,Medium Risk,Active
+UAE-PROC-2024-013,Emirates Cargo & Warehousing Co,Warehousing & Storage,Abu Dhabi,3758000,3816000.0,10,11,4.63,87.2,Medium Risk,Renewal Due
+UAE-PROC-2024-014,Etihad Cargo Operations,Packaging & Pallets,Fujairah,394000,405400.0,3,6,6.68,76.1,High Risk,Active
+UAE-PROC-2024-015,Al Futtaim Supply Logistics,Packaging & Pallets,Dubai,2704000,2675800.0,10,10,7.17,85.7,Medium Risk,Active
+UAE-PROC-2024-016,Etihad Cargo Operations,Warehousing & Storage,Fujairah,1171000,1240400.0,7,12,4.94,72.6,High Risk,Under Audit
+UAE-PROC-2024-017,Aramex Supply Chain Systems,Warehousing & Storage,Sharjah,1623000,1633200.0,14,14,4.65,90.7,Low Risk,Renewal Due
+UAE-PROC-2024-018,Gulf Logistics & Freight Solutions,Logistics & Freight,Sharjah,2819000,2701500.0,5,7,7.12,78.8,High Risk,Active
+UAE-PROC-2024-019,Desert Express Transportation,Equipment Maintenance,Dubai,1330000,1250900.0,10,12,1.57,89.9,Medium Risk,Under Audit
+UAE-PROC-2024-020,Majid Freight & Cold Chain,Equipment Maintenance,Abu Dhabi,1947000,2013300.0,10,13,5.01,79.5,High Risk,Renewal Due
+UAE-PROC-2024-021,Etihad Cargo Operations,Equipment Maintenance,Dubai,2330000,2227400.0,7,7,4.58,90.8,Low Risk,Active
+UAE-PROC-2024-022,Majid Freight & Cold Chain,Warehousing & Storage,Dubai,881000,910300.0,3,3,0.88,98.2,Low Risk,Active
+UAE-PROC-2024-023,Al Habtoor Transport & Storage,Logistics & Freight,Fujairah,2249000,2169300.0,10,10,4.23,91.5,Low Risk,Under Audit
+UAE-PROC-2024-024,Majid Freight & Cold Chain,Equipment Maintenance,Abu Dhabi,4174000,4379400.0,5,5,1.09,97.8,Low Risk,Renewal Due
+UAE-PROC-2024-025,Al Habtoor Transport & Storage,Equipment Maintenance,Ras Al Khaimah,4125000,4365100.0,3,6,5.04,79.4,High Risk,Active
+UAE-PROC-2024-026,Gulf Logistics & Freight Solutions,Equipment Maintenance,Sharjah,1195000,1146900.0,5,7,3.59,85.8,Medium Risk,Renewal Due
+UAE-PROC-2024-027,DP World Commercial Logistics,Packaging & Pallets,Ras Al Khaimah,2346000,2486600.0,3,4,6.14,84.2,Medium Risk,Under Audit
+UAE-PROC-2024-028,Emirates Cargo & Warehousing Co,Logistics & Freight,Fujairah,420000,451500.0,5,5,3.29,93.4,Low Risk,Renewal Due
+UAE-PROC-2024-029,Aramex Supply Chain Systems,Equipment Maintenance,Dubai,1648000,1616100.0,10,10,6.98,86.0,Medium Risk,Renewal Due
+UAE-PROC-2024-030,Apex Packaging UAE,Equipment Maintenance,Fujairah,4286000,4049300.0,7,7,7.28,85.4,Medium Risk,Under Audit
+UAE-PROC-2024-031,Desert Express Transportation,Cold Chain Distribution,Dubai,2869000,2665700.0,14,15,3.97,88.6,Medium Risk,Under Audit
+UAE-PROC-2024-032,DP World Commercial Logistics,Logistics & Freight,Fujairah,956000,1009700.0,3,5,0.88,91.2,Low Risk,Active
+UAE-PROC-2024-033,Crown Logistics Middle East,Logistics & Freight,Fujairah,2316000,2345200.0,3,5,0.98,91.0,Low Risk,Under Audit
+UAE-PROC-2024-034,Majid Freight & Cold Chain,Cold Chain Distribution,Sharjah,2436000,2320700.0,7,7,2.29,95.4,Low Risk,Active
+UAE-PROC-2024-035,Al Futtaim Supply Logistics,Packaging & Pallets,Ras Al Khaimah,2890000,3088400.0,3,3,3.65,92.7,Low Risk,Under Audit
+UAE-PROC-2024-036,Emirates Cargo & Warehousing Co,Logistics & Freight,Fujairah,2046000,2047900.0,5,5,6.65,86.7,Medium Risk,Active
+UAE-PROC-2024-037,Al Habtoor Transport & Storage,Packaging & Pallets,Abu Dhabi,3889000,4096700.0,7,9,7.39,78.2,High Risk,Under Audit
+UAE-PROC-2024-038,Gulf Logistics & Freight Solutions,Cold Chain Distribution,Sharjah,1148000,1228600.0,5,5,1.22,97.6,Low Risk,Active
+UAE-PROC-2024-039,Desert Express Transportation,Cold Chain Distribution,Abu Dhabi,2531000,2442600.0,5,8,2.83,83.8,Medium Risk,Active
+UAE-PROC-2024-040,Etihad Cargo Operations,Equipment Maintenance,Sharjah,716000,669300.0,10,15,2.36,77.8,High Risk,Active
+UAE-PROC-2024-041,Al Habtoor Transport & Storage,Warehousing & Storage,Sharjah,1623000,1685600.0,14,17,3.44,82.6,Medium Risk,Active
+UAE-PROC-2024-042,Emirates Cargo & Warehousing Co,Logistics & Freight,Abu Dhabi,595000,626900.0,14,16,1.45,90.1,Low Risk,Active
+UAE-PROC-2024-043,Gulf Logistics & Freight Solutions,Packaging & Pallets,Sharjah,626000,666000.0,5,8,2.17,85.2,Medium Risk,Active
+UAE-PROC-2024-044,Al Habtoor Transport & Storage,Cold Chain Distribution,Ras Al Khaimah,1566000,1672700.0,5,10,1.55,79.4,High Risk,Active
+UAE-PROC-2024-045,Crown Logistics Middle East,Logistics & Freight,Abu Dhabi,3021000,3157500.0,10,15,5.16,72.2,High Risk,Active
+UAE-PROC-2024-046,Apex Packaging UAE,Warehousing & Storage,Dubai,3433000,3637400.0,10,10,1.82,96.4,Low Risk,Renewal Due
+UAE-PROC-2024-047,Al Habtoor Transport & Storage,Packaging & Pallets,Abu Dhabi,2126000,1964000.0,5,6,2.73,91.0,Low Risk,Active
+UAE-PROC-2024-048,Apex Packaging UAE,Packaging & Pallets,Fujairah,3574000,3676700.0,14,14,7.07,85.9,Medium Risk,Active
+UAE-PROC-2024-049,Apex Packaging UAE,Warehousing & Storage,Fujairah,2474000,2291200.0,14,15,2.85,90.8,Low Risk,Active
+UAE-PROC-2024-050,Crown Logistics Middle East,Cold Chain Distribution,Fujairah,1247000,1224100.0,14,14,2.21,95.6,Low Risk,Renewal Due
+UAE-PROC-2024-051,Gulf Logistics & Freight Solutions,Cold Chain Distribution,Fujairah,1914000,1872400.0,3,6,6.94,75.6,High Risk,Under Audit
+UAE-PROC-2024-052,Al Habtoor Transport & Storage,Logistics & Freight,Sharjah,4454000,4318100.0,10,10,3.26,93.5,Low Risk,Active
+UAE-PROC-2024-053,Etihad Cargo Operations,Warehousing & Storage,Abu Dhabi,3744000,3842800.0,10,13,5.71,78.1,High Risk,Active
+UAE-PROC-2024-054,Majid Freight & Cold Chain,Cold Chain Distribution,Sharjah,3626000,3653800.0,3,3,2.44,95.1,Low Risk,Renewal Due
+UAE-PROC-2024-055,Majid Freight & Cold Chain,Cold Chain Distribution,Sharjah,4109000,4070700.0,5,7,3.76,85.5,Medium Risk,Active
+UAE-PROC-2024-056,Al Futtaim Supply Logistics,Logistics & Freight,Sharjah,3045000,2846900.0,5,8,2.6,84.3,Medium Risk,Active
+UAE-PROC-2024-057,DP World Commercial Logistics,Logistics & Freight,Dubai,2305000,2483500.0,14,19,5.86,70.8,High Risk,Renewal Due
+UAE-PROC-2024-058,Crown Logistics Middle East,Cold Chain Distribution,Abu Dhabi,3445000,3441900.0,5,5,5.06,89.9,Medium Risk,Active
+UAE-PROC-2024-059,Emirates Cargo & Warehousing Co,Equipment Maintenance,Abu Dhabi,1740000,1824700.0,14,15,0.76,95.0,Low Risk,Active
+UAE-PROC-2024-060,Emirates Cargo & Warehousing Co,Equipment Maintenance,Abu Dhabi,4106000,4216100.0,14,16,2.65,87.7,Medium Risk,Renewal Due
+UAE-PROC-2024-061,Majid Freight & Cold Chain,Cold Chain Distribution,Ras Al Khaimah,3952000,4203200.0,10,11,2.24,92.0,Low Risk,Active
+UAE-PROC-2024-062,Al Futtaim Supply Logistics,Packaging & Pallets,Fujairah,4269000,4355600.0,7,8,0.95,94.6,Low Risk,Active
+UAE-PROC-2024-063,Aramex Supply Chain Systems,Packaging & Pallets,Sharjah,2919000,3102600.0,3,3,1.47,97.1,Low Risk,Renewal Due
+UAE-PROC-2024-064,Desert Express Transportation,Warehousing & Storage,Abu Dhabi,826000,814700.0,7,9,3.71,85.6,Medium Risk,Active
+UAE-PROC-2024-065,Aramex Supply Chain Systems,Equipment Maintenance,Ras Al Khaimah,460000,486300.0,14,15,3.79,88.9,Medium Risk,Active
+UAE-PROC-2024-066,Apex Packaging UAE,Equipment Maintenance,Ras Al Khaimah,2106000,2102000.0,7,8,3.85,88.8,Medium Risk,Renewal Due
+UAE-PROC-2024-067,Al Habtoor Transport & Storage,Equipment Maintenance,Abu Dhabi,4128000,4405100.0,14,16,0.59,91.8,Low Risk,Renewal Due
+UAE-PROC-2024-068,Majid Freight & Cold Chain,Cold Chain Distribution,Dubai,987000,1009500.0,5,10,3.68,75.1,High Risk,Active
+UAE-PROC-2024-069,Apex Packaging UAE,Equipment Maintenance,Sharjah,2033000,2018300.0,7,12,6.65,69.2,High Risk,Active
+UAE-PROC-2024-070,Crown Logistics Middle East,Packaging & Pallets,Dubai,4152000,3832700.0,14,14,7.5,85.0,Medium Risk,Active
+UAE-PROC-2024-071,Aramex Supply Chain Systems,Logistics & Freight,Dubai,554000,593900.0,5,10,0.54,81.4,Medium Risk,Active
+UAE-PROC-2024-072,Aramex Supply Chain Systems,Warehousing & Storage,Ras Al Khaimah,1237000,1249700.0,5,6,5.37,85.8,Medium Risk,Active
+UAE-PROC-2024-073,DP World Commercial Logistics,Cold Chain Distribution,Fujairah,1238000,1293000.0,5,5,1.17,97.7,Low Risk,Active
+UAE-PROC-2024-074,Apex Packaging UAE,Cold Chain Distribution,Ras Al Khaimah,3549000,3799700.0,5,5,4.6,90.8,Low Risk,Active
+UAE-PROC-2024-075,Emirates Cargo & Warehousing Co,Packaging & Pallets,Fujairah,1291000,1352200.0,14,19,0.69,81.1,Medium Risk,Under Audit
+UAE-PROC-2024-076,Crown Logistics Middle East,Packaging & Pallets,Dubai,4444000,4548900.0,3,8,3.38,75.7,High Risk,Renewal Due
+UAE-PROC-2024-077,Emirates Cargo & Warehousing Co,Equipment Maintenance,Sharjah,4066000,4200900.0,10,10,5.61,88.8,Medium Risk,Active
+UAE-PROC-2024-078,Majid Freight & Cold Chain,Cold Chain Distribution,Ras Al Khaimah,4108000,4065700.0,14,14,2.69,94.6,Low Risk,Active
+UAE-PROC-2024-079,Emirates Cargo & Warehousing Co,Packaging & Pallets,Ras Al Khaimah,2297000,2389100.0,14,16,5.14,82.7,Medium Risk,Active
+UAE-PROC-2024-080,Gulf Logistics & Freight Solutions,Equipment Maintenance,Sharjah,1789000,1785400.0,7,12,2.23,78.0,High Risk,Active
+UAE-PROC-2024-081,Majid Freight & Cold Chain,Packaging & Pallets,Fujairah,383000,384000.0,5,5,2.11,95.8,Low Risk,Renewal Due
+UAE-PROC-2024-082,Red Sea Freight Services,Cold Chain Distribution,Abu Dhabi,4200000,4298000.0,10,11,6.03,84.4,Medium Risk,Active
+UAE-PROC-2024-083,Apex Packaging UAE,Warehousing & Storage,Ras Al Khaimah,2293000,2221900.0,14,14,3.76,92.5,Low Risk,Under Audit
+UAE-PROC-2024-084,Al Habtoor Transport & Storage,Equipment Maintenance,Fujairah,3009000,2937700.0,10,10,2.58,94.8,Low Risk,Active
+UAE-PROC-2024-085,Emirates Cargo & Warehousing Co,Warehousing & Storage,Sharjah,1279000,1328700.0,5,5,1.94,96.1,Low Risk,Renewal Due
+UAE-PROC-2024-086,Apex Packaging UAE,Cold Chain Distribution,Fujairah,2618000,2819300.0,5,5,2.02,96.0,Low Risk,Active
+UAE-PROC-2024-087,Apex Packaging UAE,Logistics & Freight,Fujairah,1336000,1287800.0,3,5,2.47,88.1,Medium Risk,Active
+UAE-PROC-2024-088,Al Futtaim Supply Logistics,Equipment Maintenance,Dubai,400000,404700.0,10,11,3.53,89.4,Medium Risk,Active
+UAE-PROC-2024-089,Gulf Logistics & Freight Solutions,Packaging & Pallets,Ras Al Khaimah,1234000,1297600.0,10,11,0.93,94.6,Low Risk,Active
+UAE-PROC-2024-090,DP World Commercial Logistics,Warehousing & Storage,Fujairah,2789000,2603900.0,5,5,4.36,91.3,Low Risk,Renewal Due
+UAE-PROC-2024-091,Majid Freight & Cold Chain,Cold Chain Distribution,Fujairah,2148000,2242800.0,10,11,6.85,82.8,Medium Risk,Active
+UAE-PROC-2024-092,Majid Freight & Cold Chain,Equipment Maintenance,Sharjah,793000,806900.0,3,8,1.88,78.7,High Risk,Active
+UAE-PROC-2024-093,Apex Packaging UAE,Logistics & Freight,Abu Dhabi,2264000,2145800.0,3,3,0.42,99.2,Low Risk,Renewal Due
+UAE-PROC-2024-094,Desert Express Transportation,Cold Chain Distribution,Ras Al Khaimah,2685000,2484200.0,7,10,2.41,84.7,Medium Risk,Renewal Due
+UAE-PROC-2024-095,Emirates Cargo & Warehousing Co,Warehousing & Storage,Sharjah,1920000,1897000.0,14,14,5.0,90.0,Low Risk,Active
+UAE-PROC-2024-096,DP World Commercial Logistics,Logistics & Freight,Dubai,1659000,1736700.0,14,17,6.25,77.0,High Risk,Active
+UAE-PROC-2024-097,Red Sea Freight Services,Logistics & Freight,Ras Al Khaimah,2791000,2880200.0,7,9,4.23,84.5,Medium Risk,Renewal Due
+UAE-PROC-2024-098,Emirates Cargo & Warehousing Co,Cold Chain Distribution,Dubai,3839000,3983100.0,14,14,0.58,98.8,Low Risk,Active
+UAE-PROC-2024-099,Al Futtaim Supply Logistics,Cold Chain Distribution,Fujairah,469000,506500.0,7,9,0.69,91.6,Low Risk,Active
+UAE-PROC-2024-100,Red Sea Freight Services,Cold Chain Distribution,Ras Al Khaimah,2578000,2446600.0,14,15,4.91,86.7,Medium Risk,Renewal Due
+UAE-PROC-2024-101,Emirates Cargo & Warehousing Co,Equipment Maintenance,Sharjah,3645000,3547800.0,3,8,1.54,79.4,High Risk,Renewal Due
+UAE-PROC-2024-102,Desert Express Transportation,Equipment Maintenance,Sharjah,3580000,3759600.0,14,14,3.63,92.7,Low Risk,Active
+UAE-PROC-2024-103,Apex Packaging UAE,Packaging & Pallets,Dubai,3611000,3821800.0,3,6,6.57,76.4,High Risk,Renewal Due
+UAE-PROC-2024-104,Crown Logistics Middle East,Logistics & Freight,Abu Dhabi,3263000,3327000.0,10,13,3.54,82.4,Medium Risk,Active
+UAE-PROC-2024-105,Aramex Supply Chain Systems,Packaging & Pallets,Fujairah,1373000,1467000.0,10,13,3.84,81.8,Medium Risk,Active
+UAE-PROC-2024-106,Al Futtaim Supply Logistics,Cold Chain Distribution,Abu Dhabi,1597000,1548600.0,3,5,3.3,86.4,Medium Risk,Active
+UAE-PROC-2024-107,Emirates Cargo & Warehousing Co,Equipment Maintenance,Dubai,1561000,1560600.0,7,9,5.41,82.2,Medium Risk,Renewal Due
+UAE-PROC-2024-108,Red Sea Freight Services,Equipment Maintenance,Abu Dhabi,4041000,4074100.0,10,10,6.95,86.1,Medium Risk,Under Audit
+UAE-PROC-2024-109,Desert Express Transportation,Warehousing & Storage,Dubai,2563000,2674800.0,10,10,7.03,85.9,Medium Risk,Under Audit
+UAE-PROC-2024-110,Apex Packaging UAE,Logistics & Freight,Sharjah,2745000,2893200.0,14,17,3.88,81.7,Medium Risk,Active
+UAE-PROC-2024-111,Red Sea Freight Services,Cold Chain Distribution,Ras Al Khaimah,3127000,3043200.0,14,15,3.63,89.2,Medium Risk,Active
+UAE-PROC-2024-112,Aramex Supply Chain Systems,Warehousing & Storage,Fujairah,3437000,3290500.0,10,10,2.66,94.7,Low Risk,Renewal Due
+UAE-PROC-2024-113,Desert Express Transportation,Equipment Maintenance,Ras Al Khaimah,1546000,1544800.0,3,3,3.97,92.1,Low Risk,Under Audit
+UAE-PROC-2024-114,Al Habtoor Transport & Storage,Logistics & Freight,Ras Al Khaimah,1116000,1120600.0,10,10,5.53,88.9,Medium Risk,Renewal Due
+UAE-PROC-2024-115,Al Futtaim Supply Logistics,Warehousing & Storage,Dubai,4146000,4332800.0,7,7,4.83,90.3,Low Risk,Renewal Due
+UAE-PROC-2024-116,Al Futtaim Supply Logistics,Logistics & Freight,Sharjah,3413000,3661000.0,10,15,4.24,74.0,High Risk,Under Audit
+UAE-PROC-2024-117,Emirates Cargo & Warehousing Co,Warehousing & Storage,Sharjah,2163000,2248400.0,10,10,5.8,88.4,Medium Risk,Active
+UAE-PROC-2024-118,Red Sea Freight Services,Warehousing & Storage,Sharjah,537000,498000.0,3,3,2.95,94.1,Low Risk,Renewal Due
+UAE-PROC-2024-119,DP World Commercial Logistics,Warehousing & Storage,Fujairah,3675000,3713800.0,5,5,1.64,96.7,Low Risk,Under Audit
+UAE-PROC-2024-120,Crown Logistics Middle East,Cold Chain Distribution,Abu Dhabi,4376000,4665000.0,5,5,3.67,92.7,Low Risk,Active
+UAE-PROC-2024-121,Red Sea Freight Services,Packaging & Pallets,Dubai,4111000,4374900.0,14,14,0.92,98.2,Low Risk,Active
+UAE-PROC-2024-122,Majid Freight & Cold Chain,Packaging & Pallets,Ras Al Khaimah,2348000,2331800.0,7,7,7.5,85.0,Medium Risk,Renewal Due
+UAE-PROC-2024-123,Emirates Cargo & Warehousing Co,Warehousing & Storage,Ras Al Khaimah,3240000,3278800.0,7,7,7.34,85.3,Medium Risk,Renewal Due
+UAE-PROC-2024-124,Apex Packaging UAE,Logistics & Freight,Fujairah,701000,747100.0,10,15,6.82,68.9,High Risk,Active
+UAE-PROC-2024-125,Aramex Supply Chain Systems,Cold Chain Distribution,Sharjah,2094000,2139800.0,14,14,5.21,89.6,Medium Risk,Active
+UAE-PROC-2024-126,Al Futtaim Supply Logistics,Logistics & Freight,Dubai,2830000,2960700.0,3,5,2.99,87.0,Medium Risk,Active
+UAE-PROC-2024-127,Emirates Cargo & Warehousing Co,Packaging & Pallets,Sharjah,3703000,3510800.0,5,10,4.23,74.0,High Risk,Active
+UAE-PROC-2024-128,Etihad Cargo Operations,Cold Chain Distribution,Sharjah,1647000,1583000.0,10,15,2.5,77.5,High Risk,Active
+UAE-PROC-2024-129,Emirates Cargo & Warehousing Co,Equipment Maintenance,Dubai,1453000,1512100.0,5,10,5.2,72.1,High Risk,Renewal Due
+UAE-PROC-2024-130,Etihad Cargo Operations,Packaging & Pallets,Dubai,3532000,3257300.0,14,14,3.63,92.7,Low Risk,Active
+UAE-PROC-2024-131,Majid Freight & Cold Chain,Equipment Maintenance,Sharjah,1187000,1220200.0,10,10,4.8,90.4,Low Risk,Under Audit
+UAE-PROC-2024-132,Al Habtoor Transport & Storage,Cold Chain Distribution,Abu Dhabi,817000,834700.0,10,13,2.55,84.4,Medium Risk,Renewal Due
+UAE-PROC-2024-133,Emirates Cargo & Warehousing Co,Warehousing & Storage,Dubai,604000,585100.0,10,10,1.09,97.8,Low Risk,Under Audit
+UAE-PROC-2024-134,DP World Commercial Logistics,Equipment Maintenance,Ras Al Khaimah,3339000,3430100.0,14,15,4.57,87.4,Medium Risk,Active
+UAE-PROC-2024-135,Crown Logistics Middle East,Logistics & Freight,Ras Al Khaimah,3643000,3898900.0,7,7,5.3,89.4,Medium Risk,Active
+UAE-PROC-2024-136,Red Sea Freight Services,Equipment Maintenance,Abu Dhabi,3271000,3061300.0,7,9,6.8,79.4,High Risk,Active
+UAE-PROC-2024-137,Gulf Logistics & Freight Solutions,Equipment Maintenance,Sharjah,1854000,1992900.0,10,10,5.11,89.8,Medium Risk,Under Audit
+UAE-PROC-2024-138,Gulf Logistics & Freight Solutions,Logistics & Freight,Sharjah,2295000,2474500.0,14,14,0.89,98.2,Low Risk,Under Audit
+UAE-PROC-2024-139,Aramex Supply Chain Systems,Cold Chain Distribution,Abu Dhabi,2208000,2147400.0,5,10,6.79,68.9,High Risk,Active
+UAE-PROC-2024-140,Apex Packaging UAE,Warehousing & Storage,Abu Dhabi,2353000,2465400.0,3,6,6.55,76.4,High Risk,Active
+UAE-PROC-2024-141,Gulf Logistics & Freight Solutions,Packaging & Pallets,Abu Dhabi,2952000,2723300.0,7,7,1.3,97.4,Low Risk,Renewal Due
+UAE-PROC-2024-142,Etihad Cargo Operations,Logistics & Freight,Dubai,4201000,4166200.0,7,9,4.62,83.8,Medium Risk,Renewal Due
+UAE-PROC-2024-143,Etihad Cargo Operations,Warehousing & Storage,Fujairah,655000,678800.0,14,14,3.65,92.7,Low Risk,Active
+UAE-PROC-2024-144,Gulf Logistics & Freight Solutions,Equipment Maintenance,Ras Al Khaimah,3792000,3904900.0,10,13,6.86,75.8,High Risk,Active
+UAE-PROC-2024-145,Emirates Cargo & Warehousing Co,Packaging & Pallets,Fujairah,1515000,1409700.0,7,9,4.89,83.2,Medium Risk,Under Audit
+UAE-PROC-2024-146,Desert Express Transportation,Packaging & Pallets,Ras Al Khaimah,2715000,2694900.0,14,15,1.1,94.3,Low Risk,Active
+UAE-PROC-2024-147,Al Futtaim Supply Logistics,Cold Chain Distribution,Abu Dhabi,3823000,3793400.0,5,6,2.81,90.9,Low Risk,Renewal Due
+UAE-PROC-2024-148,Crown Logistics Middle East,Equipment Maintenance,Dubai,2860000,2826500.0,7,7,7.17,85.7,Medium Risk,Renewal Due
+UAE-PROC-2024-149,Emirates Cargo & Warehousing Co,Logistics & Freight,Dubai,1063000,1051400.0,7,12,1.32,79.9,High Risk,Active
+UAE-PROC-2024-150,Majid Freight & Cold Chain,Cold Chain Distribution,Fujairah,3000000,3081600.0,10,10,6.6,86.8,Medium Risk,Renewal Due
