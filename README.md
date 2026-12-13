@@ -1,35 +1,37 @@
-# procurement-spend-vendor-sla-analytics
-# UAE Public Sector Procurement Spend & Vendor SLA Performance Dashboard #
-# Executive Overview 
-This project presents an end-to-end Procurement Analytics & Vendor SLA Performance Dashboard designed to optimize multi-regional public logistics spend, evaluate supplier delivery compliance, and mitigate commercial risk across the UAE (Dubai, Abu Dhabi, Sharjah, and Northern Emirates). 
+# UAE Procurement Spend &amp; Vendor SLA Performance Analytics Engine
 
-Built to mirror public-sector contract governance standards, the interactive visual model translates raw procurement transaction data into actionable executive insights. 
+## Executive Summary
+This enterprise data project models a public-sector procurement intelligence environment across the United Arab Emirates (**Dubai, Abu Dhabi, Sharjah, Ras Al Khaimah, and Fujairah**). It analyzes **150 vendor contracts** representing **AED 365.4M** in approved budget allocations across logistics, cold chain distribution, warehousing, equipment maintenance, and packaging.
+
+Using an automated 3-way matching logic and vendor SLA scoring engine, this model identifies **AED 3.1M in pricing overcharge leakages** and flags **AED 14.7M in potential SLA defect claims** across 49 high-risk vendor contracts.
 
 ---
 
-## Key Features & Visual Analytics 
-Executive Spend Transparency: Category-wise breakdown of total commercial spend across logistics, warehousing, packaging, equipment maintenance, and cold chain operations. 
+## Strategic Business Impact &amp; Key Metrics
 
-Supplier SLA & Defect Tracking: Multi-criteria performance scoring evaluating delivery timeliness (\`Target\_Delivery\_Days\` vs. \`Actual\_Delivery\_Days\`) and transit/storage defect rates. 
+* **Total Approved Contract Value:** AED 365,368,000
+* **Total Actual Billed Spend:** AED 368,464,800
+* **Net Price Overcharge / Leakage:** **AED 3,096,800** (58.7% of contracts experienced budget overruns)
+* **Average Portfolio SLA Compliance:** 87.06% (Benchmark Target: 95.0%)
+* **Total Estimated SLA Defect Claims:** **AED 14,693,136**
+* **Critical Vendor SLA Breaches:** 49 contracts flagged (&lt;85.0% score) requiring immediate commercial escalation.
 
-Vendor Risk Matrix: Automated categorization of suppliers into Low, Medium, and High-Risk tiers based on contract SLA scores. 
+---
 
-Geographic & Regional Slicing: Multi-region spend analysis isolating regional operational bottlenecks across UAE supply hubs. 
+## Technical Architecture &amp; Tools Used
 
---- 
+* **Excel / OpenPyXL:** 3-Sheet Financial Model with dynamic `SUMIF`, `COUNTIFS`, `AVERAGEIF` formulas, 3-way match reconciliation tables, and executive KPI cards.
+* **Python (Pandas &amp; NumPy):** Automated spend audit engine (`procurement_analysis.py`) performing data ingestion, leakage aggregation, and regional risk classification.
+* **SQL (Analytics Queries):** Multi-table queries written for PostgreSQL/Snowflake data warehouse deployment.
 
-## Data Architecture & Tech Stack 
-Dataset: 150 Public Procurement Contracts across UAE Supply Operations
+---
 
-Data Processing: Python (Pandas) & Advanced Excel 
+## Repository Structure
 
-Business Intelligence Tool: Microsoft Power BI / Interactive Dashboards 
+├── procurement\_spend\_vendor\_sla\_data.csv # Raw 150-contract dataset ├── UAE\_Procurement\_Spend\_SLA\_Model.xlsx # Executive 3-Sheet Excel Model ├── procurement\_analysis.py # Automated Python Audit Engine └── README.md # Project documentation &amp; business impact
 
-Key Metrics Analyzed: \`Contract\_Value\_AED\`, \`Actual\_Spend\_AED\`, \`SLA\_Compliance\_Score\_%\`, \`Defect\_Loss\_Rate\_%\` 
+---
 
---- 
-
-## Repository Contents 
-\`procurement\_spend\_vendor\_sla\_data.csv\` - Cleaned synthetic procurement transaction dataset. 
-\`Procurement\_Dashboard.pbix\` - Interactive Power BI Report File. 
-\`/docs\` - Dashboard screenshots and project documentation.
+## How to Run the Analysis 
+\`\`\`bash 
+* Ingest raw contract data and run the automated spend &amp; SLA audit: python3 procurement\_analysis.py
