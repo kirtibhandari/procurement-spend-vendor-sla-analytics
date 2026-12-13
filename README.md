@@ -39,7 +39,7 @@ This enterprise procurement audit engine analyzes **AED 362.0M** in actual procu
 * dashboard\_preview.png # Dashboard Architecture &amp; Visual Preview
 * procurement\_spend\_vendor\_sla\_data.csv # Cleaned Procurement Dataset (150 Records)
 * procurement\_analysis.py # Python Audit &amp; Data Pipeline Script
-* UAE\_Procurement\_Spend\_SLA\_Model-2.xlsx # Master Data Model with Formatted Metrics
+* UAE\_Procurement\_Spend\_SLA\_Model.xlsx # Master Data Model with Formatted Metrics
 
 ## How to Replicate
 
